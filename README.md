@@ -8,7 +8,7 @@
 This mini-project aims to **analyze and predict global temperature anomalies** using time series forecasting techniques.
 In the context of **climate change**, accurate temperature forecasting is crucial for understanding long-term warming trends and assessing their environmental impacts.
 
-The notebook `main.ipynb` provides a full workflow — from data preprocessing to model evaluation — using the dataset `temperature.csv`.
+The notebook `main.ipynb` provides a full workflow - from data preprocessing to model evaluation - using the dataset `temperature.csv`.
 
 ---
 
@@ -112,9 +112,6 @@ The forecasting model successfully reproduces the **global warming trend** and p
 Data Science & Climate Modeling Enthusiast
 📫 Contact: [[diego.bravo.contact@gmail.com](mailto:diego.bravo.contact@gmail.com)]
 
----
-
-> “Climate modeling is not only about prediction — it’s about understanding our planet’s story through data.”
 
 ## 🙏 Acknowledgements
 - Thanks to [Machine Learnia](https://www.youtube.com/c/clearcode) for the idea
